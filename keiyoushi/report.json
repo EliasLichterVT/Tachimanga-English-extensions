@@ -12,7 +12,7 @@
     {
       "name": "Comikey",
       "packageName": "eu.kanade.tachiyomi.extension.all.comikey",
-      "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/14e2239/tachiyomi-all.comikey-v1.6.15.apk"
+      "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0793b1b/tachiyomi-all.comikey-v1.6.15.apk"
     },
     {
       "name": "MangaDex",
@@ -22,7 +22,7 @@
     {
       "name": "MangaFire",
       "packageName": "eu.kanade.tachiyomi.extension.all.mangafire",
-      "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/5244cf4/tachiyomi-all.mangafire-v1.6.41.apk"
+      "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0793b1b/tachiyomi-all.mangafire-v1.6.41.apk"
     },
     {
       "name": "Tappytoon",
@@ -62,7 +62,7 @@
     {
       "name": "Manhua Plus",
       "packageName": "eu.kanade.tachiyomi.extension.en.manhuaplus",
-      "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/7a82aaf/tachiyomi-en.manhuaplus-v1.6.69.apk"
+      "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0793b1b/tachiyomi-en.manhuaplus-v1.6.70.apk"
     },
     {
       "name": "Tapas",
@@ -72,7 +72,7 @@
     {
       "name": "Toonily",
       "packageName": "eu.kanade.tachiyomi.extension.en.toonily",
-      "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/7a82aaf/tachiyomi-en.toonily-v1.6.80.apk"
+      "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0793b1b/tachiyomi-en.toonily-v1.6.81.apk"
     },
     {
       "name": "Weeb Central",
