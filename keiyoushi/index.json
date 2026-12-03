@@ -673,22 +673,22 @@
         "name": "Mangakakalot",
         "packageName": "eu.kanade.tachiyomi.extension.en.mangakakalot",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/5244cf4/tachiyomi-en.mangakakalot-v1.6.31.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/5582de7/tachiyomi-en.mangakakalot-v1.6.32.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/mangakakalot/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/5244cf4/tachiyomi-en.mangakakalot-v1.6.31.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/5582de7/tachiyomi-en.mangakakalot-v1.6.32.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106031",
-        "versionName": "1.6.31",
+        "versionCode": "106032",
+        "versionName": "1.6.32",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
             "id": "2528986671771677900",
             "name": "Mangakakalot",
             "language": "en",
-            "homeUrl": "https://www.katamanga.com",
+            "homeUrl": "https://www.mangagoku.com",
             "mirrorUrls": [
-              "https://www.katamanga.com",
+              "https://www.mangagoku.com",
               "https://www.mangakakalove.com"
             ]
           }
