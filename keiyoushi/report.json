@@ -7,77 +7,77 @@
     {
       "name": "AsmHentai",
       "packageName": "eu.kanade.tachiyomi.extension.all.asmhentai",
-      "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/c838d42-0/tachiyomi-all.asmhentai-v1.6.15.apk"
+      "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/6352961-0/tachiyomi-all.asmhentai-v1.6.15.apk"
     },
     {
       "name": "Comikey",
       "packageName": "eu.kanade.tachiyomi.extension.all.comikey",
-      "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/c838d42-0/tachiyomi-all.comikey-v1.6.15.apk"
+      "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/6352961-0/tachiyomi-all.comikey-v1.6.15.apk"
     },
     {
       "name": "MangaDex",
       "packageName": "eu.kanade.tachiyomi.extension.all.mangadex",
-      "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/5cd0de3/tachiyomi-all.mangadex-v1.6.7.apk"
+      "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/6352961-0/tachiyomi-all.mangadex-v1.6.7.apk"
     },
     {
       "name": "MangaFire",
       "packageName": "eu.kanade.tachiyomi.extension.all.mangafire",
-      "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/c838d42-0/tachiyomi-all.mangafire-v1.6.41.apk"
+      "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/6352961-0/tachiyomi-all.mangafire-v1.6.41.apk"
     },
     {
       "name": "Tappytoon",
       "packageName": "eu.kanade.tachiyomi.extension.all.tappytoon",
-      "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/c838d42-0/tachiyomi-all.tappytoon-v1.6.4.apk"
+      "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/6352961-0/tachiyomi-all.tappytoon-v1.6.4.apk"
     },
     {
       "name": "Webtoons.com",
       "packageName": "eu.kanade.tachiyomi.extension.all.webtoons",
-      "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/c838d42-0/tachiyomi-all.webtoons-v1.6.5.apk"
+      "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/6352961-0/tachiyomi-all.webtoons-v1.6.5.apk"
     },
     {
       "name": "Asura Scans",
       "packageName": "eu.kanade.tachiyomi.extension.en.asurascans",
-      "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/c838d42-0/tachiyomi-en.asurascans-v1.6.72.apk"
+      "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/6352961-0/tachiyomi-en.asurascans-v1.6.72.apk"
     },
     {
       "name": "Flame Comics",
       "packageName": "eu.kanade.tachiyomi.extension.en.flamecomics",
-      "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/c838d42-0/tachiyomi-en.flamecomics-v1.6.3.apk"
+      "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/6352961-0/tachiyomi-en.flamecomics-v1.6.3.apk"
     },
     {
       "name": "Mangakakalot",
       "packageName": "eu.kanade.tachiyomi.extension.en.mangakakalot",
-      "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/c838d42-1/tachiyomi-en.mangakakalot-v1.6.32.apk"
+      "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/6352961-1/tachiyomi-en.mangakakalot-v1.6.32.apk"
     },
     {
       "name": "Manganato",
       "packageName": "eu.kanade.tachiyomi.extension.en.manganelo",
-      "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/c838d42-1/tachiyomi-en.manganelo-v1.6.28.apk"
+      "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/6352961-1/tachiyomi-en.manganelo-v1.6.28.apk"
     },
     {
       "name": "MangaPill",
       "packageName": "eu.kanade.tachiyomi.extension.en.mangapill",
-      "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/c838d42-1/tachiyomi-en.mangapill-v1.6.1.apk"
+      "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/6352961-1/tachiyomi-en.mangapill-v1.6.1.apk"
     },
     {
       "name": "Manhua Plus",
       "packageName": "eu.kanade.tachiyomi.extension.en.manhuaplus",
-      "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/c838d42-1/tachiyomi-en.manhuaplus-v1.6.70.apk"
+      "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/6352961-1/tachiyomi-en.manhuaplus-v1.6.71.apk"
     },
     {
       "name": "Tapas",
       "packageName": "eu.kanade.tachiyomi.extension.en.tapastic",
-      "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/c838d42-1/tachiyomi-en.tapastic-v1.6.6.apk"
+      "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/6352961-1/tachiyomi-en.tapastic-v1.6.6.apk"
     },
     {
       "name": "Toonily",
       "packageName": "eu.kanade.tachiyomi.extension.en.toonily",
-      "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/c838d42-1/tachiyomi-en.toonily-v1.6.81.apk"
+      "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/6352961-1/tachiyomi-en.toonily-v1.6.82.apk"
     },
     {
       "name": "Weeb Central",
       "packageName": "eu.kanade.tachiyomi.extension.en.weebcentral",
-      "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/c838d42-1/tachiyomi-en.weebcentral-v1.6.27.apk"
+      "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/6352961-1/tachiyomi-en.weebcentral-v1.6.27.apk"
     }
   ]
 }
